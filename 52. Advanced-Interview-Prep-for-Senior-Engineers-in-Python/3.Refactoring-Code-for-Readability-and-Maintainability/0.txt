@@ -1,0 +1,42 @@
+Unit 1
+5 practices
+57 min
+Understanding Code Smells: Identifying the Need for Refactoring in Your Code
+Refactor Beverage Cost Calculation Code
+Refactor Product Billing Code
+Refactor Match Results Printer
+Refactor Item Pricing Code
+Refactor the Discount Application Logic in the Billing System
+Unit 2
+5 practices
+57 min
+Refactoring Essentials: Extract, Rename, and Substitute Techniques
+Refactoring to Extract Discount Calculation Function
+Refactoring for Distance Calculations
+Refactor to Use Built-In Functionality
+Refactor Item Pricing Functionality for Enhanced Readability and Modularity
+Refactor Rectangle Geometry Code for Clarity and Efficiency
+Unit 3
+5 practices
+57 min
+Refactoring with OOP: Enhancing Code Readability
+Refactor Book Management with Encapsulation Principles
+Refactor Temperature Conversion to Use Abstraction Principles
+Refactor Notification System to Implement Polymorphism
+Refactor ShoppingCart for Better Modularity Using Composition
+Refactor User and Account Management with OOP Principles
+Unit 4
+3 practices
+39 min
+Decoding Code Decoupling and Modularization: A Beginner's Guide
+Refactoring Employee Class for Improved Modularity
+Refactor Bookstore Inventory System for Enhanced Modularity
+Refactor User Management System for Enhanced Modularity
+Unit 5
+4 practices
+48 min
+Refactoring in Action: Simplifying Complex Code for Beginners
+Refactor the Battle Impact Calculator
+Refining the Adventure Damage Calculator
+Refactor the Adventure Scoring System
+Refactor the Adventure Quest Code for Enhanced Readability and Structure

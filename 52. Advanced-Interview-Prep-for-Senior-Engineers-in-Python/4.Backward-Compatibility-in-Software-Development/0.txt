@@ -1,0 +1,41 @@
+Unit 1
+4 practices
+48 min
+Maintaining Backward Compatibility with Versioning in Python
+Enhancing Weather Information System for Comprehensive Daily Summaries
+Implementing Advanced Item Addition in a Shopping Cart with Discount Support
+Enhancing Logger Class for Severity Level Logging
+Implementing Versioned File Reading for Text and JSON Files
+Unit 2
+5 practices
+57 min
+Understanding Method Overloading for Backward Compatibility in Python
+Enhancing Task Prioritization in TaskManager with Urgency Flag
+Enhancing BeverageCreator: Adding Special Instructions and Snack Options
+Enhancing Financial Reporting with Comparative Analysis
+Enhancing Logging with Structured Data and Backward Compatibility
+Enhancing a Logging System with Method Overloading
+Unit 3
+4 practices
+48 min
+Polymorphic Magic: Adding New Features with Backward Compatibility in Python
+Enhancing MediaPlayer for Backward Compatible Audio Support
+Implementing PromotionalProduct Subclass in Marketplace Software
+Enhancing AlarmClock with Polymorphism
+Enhancing Media Library Management with Polymorphism
+Unit 4
+4 practices
+48 min
+Facilitating Seamless Evolution: Applying Facade and Adapter Patterns for Backward Compatibility
+Integrating New Payment Methods with Facade Pattern
+Implementing SMS Notification Support using the Adapter Pattern
+Implementing a Smart Home Facade for Simplified Device Control
+Integrating Video Filter Features with Adapter Pattern
+Unit 5
+4 practices
+48 min
+Evolving Code: Adding Features with Backward Compatibility in Python
+Enhancing Printer Class for HTML and JSON Content Support
+Integrating New Weather Data Provider with Backward Compatibility
+Enhancing a Configuration Parser with Type Sensitivity
+Enhancing Notification Service with Polymorphism for Backward Compatibility

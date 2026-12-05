@@ -1,0 +1,54 @@
+Unit 1
+5 practices
+57 min
+Encapsulation in Python: Securing Data with OOP Principles
+Implement Encapsulation in the CoffeeMachine Class
+Secure the CoffeeMachine Class
+Add Encapsulation to Laptop Class with Price Feature
+Encapsulating the Temperature in the Sensor class
+Encapsulate the Details of a Camera Class in Python
+Unit 2
+5 practices
+57 min
+Understanding and Implementing Abstraction in Python OOP
+Abstract Class Implementation in Python
+Abstract Communication Protocol for Space Operations
+Implementing a Light Switch Control for Various Light Sources
+Implement an Abstract Cooking Appliance Class in Python
+Advanced Multi-Layer Abstraction in Home Automation Devices
+Unit 3
+5 practices
+57 min
+Exploring Polymorphism in Python: Unlocking Flexible and Dynamic Code
+Rectifying the Polymorphic Behavior in Animal Classes
+Implement Polymorphism with Shapes in Python
+Implement Polymorphic Behaviour for Painting Different Shapes in Python
+Implementing Polymorphic Methods for Drawing Geometric Shapes in Python
+Implementing Polymorphic Method for Printers
+Unit 4
+5 practices
+57 min
+Composing Python: Building Blocks of Software Design Patterns
+Inspect the ElectricCar Behaviour
+Incorporate Composition into a Home Entertainment System
+Compose a Computer System Using Classes in Python
+Compose a Aircraft System in Python
+Implement a Computer System from Scratch
+Unit 5
+5 practices
+57 min
+Applying Design Patterns in Python: The Art of Selecting the Right Solution
+Implement a Document Editor with Design Principles in Mind
+Implementing an Audio Control System
+Implementing Shape Drawing Operations in Python
+Applying OOP Principles: Streamlined Audio Player Design
+Implementing an Advanced Text Editor Using OOP Principles
+Unit 6
+5 practices
+57 min
+Combining OOP Principles for Advanced Python Solutions
+Implementing a Shape Renderer in Python OOP
+Implementing a MusicPlayer Class with OOP Principles
+Implementing a Dynamic Zoo Simulator with OOP Principles
+Combine Encapsulation and Composition in a Small Zoo Simulation
+Implementing a Playlist Management System

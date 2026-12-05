@@ -1,0 +1,18 @@
+Unit 1
+5 practices
+57 min
+Integrating Advanced Features While Ensuring Backward Compatibility in System Design
+Enhancing a Library Management System with Reservations and History Tracking
+Enhancing a Fitness Tracking System with Scheduled Events
+Extending a Library Management System with Reservation and Notification Features
+Enhancing a Social Media Interaction System with Private Group Functionality
+Enhancing Task Management with Dependency Features
+Unit 2
+5 practices
+57 min
+Enhancing Functionality in a Voting System While Ensuring Backward Compatibility
+Enhancing Task Management with Undo Feature and Category Modification
+Enhancing Email System with Undo and Logout Features
+Enhanced Note-Taking Application with Version Control and Undo Functionality
+Enhancing a Social Media Platform with Edit Histories and Rollbacks
+Enhancing Ticket Management System with Merge and Split Functionalities
