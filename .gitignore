@@ -2,3 +2,6 @@
 diff/
 .vscode/shortcuts.json
 .claude/skills/*
+__pycache__/
+*.log
+*.bak
